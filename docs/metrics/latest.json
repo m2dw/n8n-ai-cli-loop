@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T03:25:17.445Z",
+  "generated": "2026-12-07T03:33:47.143Z",
   "src": {
     "files": 255,
     "lines": 200853,
@@ -14,7 +14,7 @@
     "lines": 90.26,
     "statements": 90.26,
     "functions": 92.14,
-    "branches": 85.65
+    "branches": 85.64
   },
   "dependencies": {
     "circularCycles": 1,
